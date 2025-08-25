@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JenkinsPipeline")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c8279ea471d99c5abca19ce8217f02d89a3823d")]
 [assembly: System.Reflection.AssemblyProductAttribute("JenkinsPipeline")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JenkinsPipeline")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
