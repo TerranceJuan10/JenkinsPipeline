@@ -1,0 +1,1 @@
+D:\Jenkins Sample\Jenkins_Pipeline\.sonarqube\out\0

@@ -1,0 +1,1 @@
+_RID:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\JenkinsPipeline.csproj¢net8.0òCSharp12

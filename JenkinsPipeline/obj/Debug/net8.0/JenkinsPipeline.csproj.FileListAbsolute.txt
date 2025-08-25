@@ -25,9 +25,9 @@ D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\staticwebass
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\staticwebassets.build.json.cache
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\staticwebassets.development.json
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\JenkinsPipeline.dll
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\refint\JenkinsPipeline.dll
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\JenkinsPipeline.pdb
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\JenkinsPipeline.genruntimeconfig.cache
 D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\ref\JenkinsPipeline.dll
+D:\Jenkins Sample\Jenkins_Pipeline\JenkinsPipeline\obj\Debug\net8.0\JenkinsPipeline.sourcelink.json

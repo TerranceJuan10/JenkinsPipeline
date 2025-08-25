@@ -1,0 +1,1 @@
+WRAD:\Jenkins Sample\Jenkins_Pipeline\TestProject\TestProject.csproj¢net8.0òCSharp12

@@ -98,3 +98,13 @@ D:\Jenkins Sample\Jenkins_Pipeline\TestProject\obj\Debug\net8.0\refint\TestProje
 D:\Jenkins Sample\Jenkins_Pipeline\TestProject\obj\Debug\net8.0\TestProject.pdb
 D:\Jenkins Sample\Jenkins_Pipeline\TestProject\obj\Debug\net8.0\TestProject.genruntimeconfig.cache
 D:\Jenkins Sample\Jenkins_Pipeline\TestProject\obj\Debug\net8.0\ref\TestProject.dll
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\CoverletSourceRootsMapping_TestProject
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\JenkinsPipeline.deps.json
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\JenkinsPipeline.runtimeconfig.json
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\appsettings.Development.json
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\appsettings.json
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\JenkinsPipeline.staticwebassets.runtime.json
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\JenkinsPipeline.staticwebassets.endpoints.json
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\JenkinsPipeline.exe
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\JenkinsPipeline.dll
+D:\Jenkins Sample\Jenkins_Pipeline\TestProject\bin\Debug\net8.0\JenkinsPipeline.pdb
